@@ -3,7 +3,6 @@
 Unified Android ↔ Windows integration ecosystem.
 
 ## Ready-to-use artifacts
-- **Windows**: `releases/windows/win-unpacked/AnotherConnect.exe` — run directly, no installation required.
 - **Android**: `releases/AnotherConnect.apk` — install on device (enable "unknown sources").
 
 ## Features
